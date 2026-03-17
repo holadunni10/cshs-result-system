@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Upload Students</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>Upload Students (CSV)</header>
+<div class="container">
+<div class="card">
+<form action="php/upload_students.php" method="POST" enctype="multipart/form-data">
+<input type="file" name="file" accept=".csv" required>
+<button name="upload">Upload</button>
+</form>
+<p>CSV columns: surname,first_name,other_names,class,gender,admission_no</p>
+</div>
+</div>
+</body>
+</html>

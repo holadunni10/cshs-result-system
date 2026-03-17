@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Enter Results</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/app.js"></script>
+</head>
+<body>
+<header>Enter Results</header>
+<div class="container">
+
+<div class="card">
+<h3>Select Class & Student</h3>
+<select id="classSelect" onchange="loadStudents()">
+<option>SS1</option>
+<option>SS2</option>
+<option>SS3</option>
+</select>
+<select id="studentSelect"></select>
+<input id="session" placeholder="Session e.g. 2025/2026">
+<input id="term" placeholder="Term e.g. 1st Term">
+</div>
+
+<div class="card">
+<h3>Subjects</h3>
+<table id="table">
+<tr><th>Subject</th><th>CA (40)</th><th>Exam (60)</th><th>Total</th><th>Grade</th></tr>
+</table>
+<p><b>Total:</b> <span id="total">0</span></p>
+<p><b>Average:</b> <span id="avg">0</span>%</p>
+</div>
+
+<div class="card">
+<h3>Promotion</h3>
+<select id="status">
+<option>Promoted</option>
+<option>Repeat</option>
+<option>Pending</option>
+</select>
+</div>
+
+<button onclick="submitResult()">Generate Result</button>
+
+<div id="certificate" style="display:none;">
+<h2>RESULT SHEET</h2>
+<div id="qr"></div>
+</div>
+
+</div>
+</body>
+</html>
